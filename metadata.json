@@ -1,0 +1,5 @@
+{
+  "name": "ShaderVM: The GPU Bytecode Runtime",
+  "description": "A revolutionary concept: A Virtual Machine running directly on GPU shaders using WebGPU. Compile high-level languages like Python-ish math or Assembly directly to shader bytecode that runs per-pixel in real-time.",
+  "requestFramePermissions": []
+}
